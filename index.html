@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Belko Store – Everything under one roof</title>
+<meta name="description" content="Belko Store is a large, realistic supermarket roleplay experience on Roblox. Shop, work and rank up – everything under one roof.">
+<meta name="theme-color" content="#121212">
+<meta property="og:title" content="Belko Store">
+<meta property="og:description" content="A realistic supermarket roleplay experience on Roblox. Everything under one roof.">
+<meta property="og:image" content="assets/img/exterior.jpg">
+<link rel="icon" type="image/png" sizes="32x32" href="assets/brand/favicon-32.png">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo+Black&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script>
+  // apply saved / system theme before paint
+  (function(){try{var t=localStorage.getItem("belko-theme");if(!t){t=window.matchMedia&&matchMedia("(prefers-color-scheme: light)").matches?"light":"dark"}document.documentElement.setAttribute("data-theme",t)}catch(e){}})();
+</script>
+</head>
+<body>
+
+<!-- ================= ICON SPRITE (own line icons, no emoji) ================= -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M10 21v-6h4v6"/></symbol>
+    <symbol id="i-store" viewBox="0 0 24 24"><path d="M3 9h18l-1.5-5h-15z"/><path d="M4 9v12h16V9"/><path d="M9 21v-6h6v6"/><path d="M3 9c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3"/></symbol>
+    <symbol id="i-hanger" viewBox="0 0 24 24"><path d="M12 7.5a2.2 2.2 0 1 1 2.2-2.2c0 1.2-.9 1.8-2.2 2.7L2.8 15.6a1.3 1.3 0 0 0 .8 2.4h16.8a1.3 1.3 0 0 0 .8-2.4L12 8"/></symbol>
+    <symbol id="i-pulse" viewBox="0 0 24 24"><path d="M2 12h4l2.5-6 4 12 2.5-6H22"/></symbol>
+    <symbol id="i-headset" viewBox="0 0 24 24"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="13" width="4" height="7" rx="1.5"/><rect x="17" y="13" width="4" height="7" rx="1.5"/><path d="M19 20c0 1.5-2 2-5 2"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.5"/><path d="M12 1.5v2.5M12 20v2.5M1.5 12H4M20 12h2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z"/></symbol>
+    <symbol id="i-discord" viewBox="0 0 24 24"><path d="M8.5 5.5c-1.8.3-3.4.9-4.8 1.8C1.6 10.5 1 13.6 1.3 16.6c1.7 1.3 3.4 2 5 2.5l1.1-1.8"/><path d="M15.5 5.5c1.8.3 3.4.9 4.8 1.8 2.1 3.2 2.7 6.3 2.4 9.3-1.7 1.3-3.4 2-5 2.5l-1.1-1.8"/><path d="M6.5 16.5c3.5 1.6 7.5 1.6 11 0"/><path d="M7 7.5c3.2-1 6.8-1 10 0"/><circle cx="9" cy="12.5" r="1.4"/><circle cx="15" cy="12.5" r="1.4"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2.5" y="5" width="19" height="14" rx="2"/><path d="m3 6.5 9 6.5 9-6.5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3.5 2"/></symbol>
+    <symbol id="i-till" viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="8" rx="1.5"/><path d="M7 7h10"/><path d="M3 21h18l-1.5-8h-15z"/><path d="M8 17h8"/></symbol>
+    <symbol id="i-scan" viewBox="0 0 24 24"><rect x="6" y="2.5" width="12" height="19" rx="2"/><path d="M10 18.5h4"/><path d="M9 7h6v6H9z"/></symbol>
+    <symbol id="i-monitor" viewBox="0 0 24 24"><rect x="2.5" y="4" width="19" height="12.5" rx="1.5"/><path d="M8 21h8M12 16.5V21"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2.5 4 5.5v6c0 5 3.4 8.6 8 10 4.6-1.4 8-5 8-10v-6z"/><path d="m8.5 12 2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-camera" viewBox="0 0 24 24"><path d="M3 7h12l3-3 3 1-2 5H3z"/><path d="M6 10v4a2 2 0 0 0 2 2h3"/><path d="M11 16v5"/><path d="M8 21h6"/></symbol>
+    <symbol id="i-fire" viewBox="0 0 24 24"><path d="M12 22c4.2 0 7-2.8 7-6.8 0-3.3-2-5.6-4-7.7-.4 1.6-1.2 2.9-2.4 3.6.3-3.6-1.4-6.6-4.1-8.6.2 3-1.3 5-2.7 6.8C4.6 10.8 5 13.1 5 15.2 5 19.2 7.8 22 12 22z"/><path d="M12 22c-1.9 0-3-1.3-3-3 0-1.8 1.4-2.7 2-4 .9 1 2.6 2 3.3 3.3.5 2-.6 3.7-2.3 3.7z"/></symbol>
+    <symbol id="i-door" viewBox="0 0 24 24"><path d="M5 21V3h11v18"/><path d="M3 21h18"/><circle cx="13" cy="12" r=".9"/><path d="M16 5h3v16"/></symbol>
+    <symbol id="i-elevator" viewBox="0 0 24 24"><rect x="4" y="2.5" width="16" height="19" rx="1.5"/><path d="M12 2.5v19"/><path d="m7 9 1.5-2L10 9M14 15l1.5 2 1.5-2"/></symbol>
+    <symbol id="i-gamepad" viewBox="0 0 24 24"><path d="M6.5 7h11a4.5 4.5 0 0 1 4.3 5.8l-1.2 4a2.7 2.7 0 0 1-4.6 1L14 16h-4l-2 1.8a2.7 2.7 0 0 1-4.6-1l-1.2-4A4.5 4.5 0 0 1 6.5 7z"/><path d="M7.5 10v4M5.5 12h4"/><circle cx="15.5" cy="11" r=".8"/><circle cx="17.5" cy="13" r=".8"/></symbol>
+    <symbol id="i-cart" viewBox="0 0 24 24"><path d="M2 3h3l2.5 12h11L21 7H6"/><circle cx="9" cy="19.5" r="1.5"/><circle cx="17" cy="19.5" r="1.5"/></symbol>
+    <symbol id="i-badge" viewBox="0 0 24 24"><rect x="5" y="6" width="14" height="16" rx="2"/><path d="M9 2.5h6v5H9z"/><circle cx="12" cy="13" r="2.3"/><path d="M8.5 19c.6-1.7 2-2.5 3.5-2.5s2.9.8 3.5 2.5"/></symbol>
+    <symbol id="i-layers" viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5z"/><path d="m3 13 9 5 9-5"/></symbol>
+    <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M20 4C10 4 4 9 4 16c0 1.4.2 2.6.6 4C10 20 20 16 20 4z"/><path d="M4.6 20C7 15 11 11 15 9"/></symbol>
+    <symbol id="i-cpu" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1.5"/><rect x="9.5" y="9.5" width="5" height="5"/><path d="M9 2.5V6M15 2.5V6M9 18v3.5M15 18v3.5M2.5 9H6M2.5 15H6M18 9h3.5M18 15h3.5"/></symbol>
+    <symbol id="i-cup" viewBox="0 0 24 24"><path d="M4 8h13v6a6 6 0 0 1-6 6h-1a6 6 0 0 1-6-6z"/><path d="M17 10h1.5a2.5 2.5 0 0 1 0 5H17"/><path d="M8 2.5c-.8 1 .8 2 0 3M12 2.5c-.8 1 .8 2 0 3"/></symbol>
+    <symbol id="i-sofa" viewBox="0 0 24 24"><path d="M4 11V8a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3v3"/><path d="M2 13a2 2 0 0 1 4 0v2h12v-2a2 2 0 0 1 4 0v6H2z"/><path d="M5 19v2M19 19v2"/></symbol>
+    <symbol id="i-basket" viewBox="0 0 24 24"><path d="M3 10h18l-2 10H5z"/><path d="m8 10 3-6M16 10l-3-6"/><path d="M9 14v3M12 14v3M15 14v3"/></symbol>
+    <symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7v.5"/><circle cx="12" cy="17" r=".9"/></symbol>
+    <symbol id="i-bulb" viewBox="0 0 24 24"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.3 1 2.1h5c0-.8.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24"><path d="M12 3 2 20h20z"/><path d="M12 10v4"/><circle cx="12" cy="17" r=".9"/></symbol>
+    <symbol id="i-roblox" viewBox="0 0 24 24"><path d="M6.2 2 2 17.8 17.8 22 22 6.2z"/><path d="m10.2 9.1 4.7 1.2-1.2 4.7-4.7-1.2z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M16 8V5a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h2"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.5 6.5a4 4 0 0 0 5.2 5.2L22 14l-2 2-2.3-2.3-7.9 7.9a2.1 2.1 0 0 1-3-3l7.9-7.9L12.4 8.4l2-2z" transform="translate(-1 -2)"/></symbol>
+  </defs>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ================= HEADER ================= -->
+<header class="topbar" id="top">
+  <div class="topbar__inner">
+    <a class="brand" href="#home" data-route="home" aria-label="Belko Store home">
+      <img src="assets/brand/belko-mark.png" alt="" class="brand__mark" width="34" height="40">
+      <span class="brand__word"><span class="wood-text">belko</span><small>STORE</small></span>
+    </a>
+
+    <nav class="tabs" aria-label="Main">
+      <a class="tab" href="#home" data-route="home"><svg class="ic"><use href="#i-home"/></svg><span>Home</span></a>
+      <a class="tab" href="#stores" data-route="stores"><svg class="ic"><use href="#i-store"/></svg><span>Our Stores</span></a>
+      <a class="tab tab--u9" href="#uptown" data-route="uptown"><svg class="ic"><use href="#i-hanger"/></svg><span>Uptown Nine<i class="u9dot"></i></span></a>
+      <a class="tab" href="#status" data-route="status"><svg class="ic"><use href="#i-pulse"/></svg><span>Status</span></a>
+      <a class="tab" href="#support" data-route="support"><svg class="ic"><use href="#i-headset"/></svg><span>Support</span></a>
+    </nav>
+
+    <div class="topbar__tools">
+      <a class="live-pill" href="#support" data-route="support" id="livePill" aria-live="polite">
+        <span class="live-dot"></span><span class="live-txt">Support</span>
+      </a>
+      <button class="icon-btn" id="themeBtn" type="button" aria-label="Toggle day and night mode">
+        <svg class="ic ic-sun"><use href="#i-sun"/></svg><svg class="ic ic-moon"><use href="#i-moon"/></svg>
+      </button>
+    </div>
+  </div>
+  <div class="topbar__oak" aria-hidden="true"></div>
+</header>
+
+<main id="main">
+
+<!-- ================= HOME ================= -->
+<section class="view" id="view-home" data-view="home">
+  <div class="hero">
+    <div class="hero__media" style="--img:url('../assets/img/arcade.jpg')"></div>
+    <div class="hero__shade"></div>
+    <div class="wrap hero__content">
+      <div class="eyebrow"><svg class="ic"><use href="#i-roblox"/></svg> A Roblox roleplay experience</div>
+      <h1 class="hero__title">Everything<br>under one <span class="wood-text">roof.</span></h1>
+      <p class="hero__lead">Belko Store is a large, realistic two-storey supermarket on Roblox. Shop in six worlds, work your shift, fix the tills as a technician and rank up from staff to management.</p>
+      <div class="hero__cta">
+        <a class="btn btn--oak" href="https://discord.gg/E2aB6bTyca" target="_blank" rel="noopener"><svg class="ic"><use href="#i-discord"/></svg>Join our Discord</a>
+        <a class="btn btn--ghost" href="#status" data-route="status"><svg class="ic"><use href="#i-pulse"/></svg>View status</a>
+      </div>
+      <div class="hero__chips">
+        <span class="chip chip--amber"><span class="dot"></span>In development</span>
+        <span class="chip"><svg class="ic"><use href="#i-clock"/></svg>Open 24/7 in game</span>
+      </div>
+    </div>
+    <a class="hero__scroll" href="#homeIntro" aria-label="Scroll down"><span></span></a>
+  </div>
+
+  <div class="wrap" id="homeIntro">
+    <div class="intro">
+      <div class="intro__text">
+        <div class="kicker">The store</div>
+        <h2>Built different. <span class="muted">By design.</span></h2>
+        <p>Warm oak, matt black steel, exposed concrete and a lot of glass. Every beam is bolted, every pipe goes somewhere, every till boots up. Belko is built to be explored up close.</p>
+        <ul class="ticks">
+          <li><svg class="ic"><use href="#i-layers"/></svg>Two floors, a glass arcade and a timber roof</li>
+          <li><svg class="ic"><use href="#i-badge"/></svg>Real jobs: tills, stock, technician, management</li>
+          <li><svg class="ic"><use href="#i-cart"/></svg>Self-checkouts, security gates and working escalators</li>
+        </ul>
+      </div>
+      <figure class="intro__img frame">
+        <img src="assets/img/entrance.jpg" alt="The timber portal at the main entrance of Belko Store" loading="lazy">
+        <figcaption>The Timber Portal – main entrance</figcaption>
+      </figure>
+    </div>
+
+    <div class="stats">
+      <div class="stat"><b data-count="6">6</b><span>Worlds under one roof</span></div>
+      <div class="stat"><b data-count="2">2</b><span>Floors &amp; a glass arcade</span></div>
+      <div class="stat"><b data-count="4">4</b><span>Teams to work in</span></div>
+      <div class="stat"><b>24/7</b><span>Open in game</span></div>
+    </div>
+
+    <div class="section-head">
+      <div><div class="kicker">Inside</div><h2>Take a look around</h2></div>
+      <a class="link" href="#stores" data-route="stores">All stores <svg class="ic"><use href="#i-arrow"/></svg></a>
+    </div>
+    <div class="gallery">
+      <figure class="g g--wide frame"><img src="assets/img/exterior.jpg" alt="Belko Store from above" loading="lazy"><figcaption>Belko Store</figcaption></figure>
+      <figure class="g frame"><img src="assets/img/gallery.jpg" alt="Upper gallery of the arcade" loading="lazy"><figcaption>The Gallery</figcaption></figure>
+      <figure class="g frame"><img src="assets/img/hall.jpg" alt="Entrance hall towards the Food Hall" loading="lazy"><figcaption>The Hall</figcaption></figure>
+      <figure class="g frame"><img src="assets/img/detail-foodhall.jpg" alt="Ceiling detail in the Food Hall" loading="lazy"><figcaption>Food Hall ceiling</figcaption></figure>
+      <figure class="g frame"><img src="assets/img/detail-uptown.jpg" alt="Track lights in Uptown Nine" loading="lazy"><figcaption>Uptown Nine</figcaption></figure>
+      <figure class="g g--wide frame"><img src="assets/img/garden.jpg" alt="Garden Centre under the timber roof" loading="lazy"><figcaption>Garden Centre</figcaption></figure>
+      <figure class="g g--wide frame"><img src="assets/img/night.jpg" alt="Belko Store at night" loading="lazy"><figcaption>Open 24/7</figcaption></figure>
+    </div>
+
+    <div class="teams">
+      <div class="teams__img frame"><img src="assets/img/uniforms.jpg" alt="The four Belko team uniforms" loading="lazy"></div>
+      <div class="teams__text">
+        <div class="kicker">Work with us</div>
+        <h2>Four teams. <span class="muted">One standard.</span></h2>
+        <p>At Belko you do more than clean. Run the tills, restock the shelves, repair doors and tills as a technician and keep the store running. Join trainings and shifts to rank up.</p>
+        <div class="team-list">
+          <div class="team"><span class="team__bar" style="--c:#2b2c2f"></span><b>Staff Team</b><span>Tills, shelves, customers</span></div>
+          <div class="team"><span class="team__bar" style="--c:#9c6a3a"></span><b>Management Team</b><span>Shifts, briefings, trainings</span></div>
+          <div class="team"><span class="team__bar" style="--c:#1d2433"></span><b>Corporate Team</b><span>Inspections, promotions</span></div>
+          <div class="team"><span class="team__bar" style="--c:#0c0c0d"></span><b>Executive Team</b><span>Leads the company</span></div>
+        </div>
+        <a class="btn btn--oak" href="https://discord.gg/E2aB6bTyca" target="_blank" rel="noopener"><svg class="ic"><use href="#i-discord"/></svg>Apply on Discord</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STORES ================= -->
+<section class="view" id="view-stores" data-view="stores" hidden>
+  <div class="page-head">
+    <div class="wrap">
+      <div class="kicker">Our stores</div>
+      <h1>Six worlds. <span class="wood-text">One roof.</span></h1>
+      <p>From the weekly shop to a new TV and a new hoodie – every department has its own look, its own team and its own details.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="stores" id="storeGrid"></div>
+  </div>
+</section>
+
+<!-- ================= UPTOWN NINE ================= -->
+<section class="view u9" id="view-uptown" data-view="uptown" hidden>
+  <div class="u9-hero">
+    <div class="u9-hero__bg" aria-hidden="true">NINE.</div>
+    <div class="wrap u9-hero__inner">
+      <div class="u9-tag">Our own streetwear brand · Only at Belko Store</div>
+      <h1 class="u9-title">UPTOWN<br>NINE<i></i></h1>
+      <p class="u9-lead">Built in the city. Sold under one roof. Uptown Nine is Belko's own streetwear label – exclusive designs you won't find anywhere else on Roblox.</p>
+      <div class="u9-cta">
+        <a class="u9-btn" href="#u9-women">Women</a>
+        <a class="u9-btn" href="#u9-men">Men</a>
+        <a class="u9-btn u9-btn--ghost" href="#u9-winter">Winter</a>
+      </div>
+    </div>
+  </div>
+  <div class="u9-ticker" aria-hidden="true"><div class="u9-ticker__track"></div></div>
+
+  <div class="wrap">
+    <div class="u9-block" id="u9-women">
+      <div class="u9-head"><span class="u9-num">01</span><h2>Women's Collection</h2><span class="u9-sub">Cropped · Corset · Flare</span></div>
+      <figure class="u9-poster"><img src="assets/img/u9-women.jpg" alt="Uptown Nine Women's Collection" loading="lazy"></figure>
+    </div>
+
+    <div class="u9-block" id="u9-winter">
+      <div class="u9-head"><span class="u9-num">02</span><h2>Women's Winter</h2><span class="u9-sub">Track · Puffer · Denim</span></div>
+      <figure class="u9-poster"><img src="assets/img/u9-winter.jpg" alt="Uptown Nine Women's Winter Collection" loading="lazy"></figure>
+    </div>
+
+    <div class="u9-block" id="u9-men">
+      <div class="u9-head"><span class="u9-num">03</span><h2>Men's Collection 01</h2><span class="u9-sub">The first drop</span></div>
+      <figure class="u9-poster"><img src="assets/img/u9-men.jpg" alt="Uptown Nine Men's Collection 01" loading="lazy"></figure>
+      <div class="u9-grid">
+        <figure class="u9-item"><img src="assets/img/u9-track.jpg" alt="Track Suit front and back" loading="lazy"><figcaption><b>Track Suit</b><span>Charcoal / Cream</span></figcaption></figure>
+        <figure class="u9-item"><img src="assets/img/u9-mocha.jpg" alt="Washed Mocha Hoodie front and back" loading="lazy"><figcaption><b>Washed Mocha Hoodie</b><span>Vintage wash</span></figcaption></figure>
+        <figure class="u9-item"><img src="assets/img/u9-colorblock.jpg" alt="Colorblock Hoodie front and back" loading="lazy"><figcaption><b>Colorblock Hoodie</b><span>Forest / Bone</span></figcaption></figure>
+        <figure class="u9-item"><img src="assets/img/u9-tee.jpg" alt="Transit Line Tee front and back" loading="lazy"><figcaption><b>Transit Line Tee</b><span>Off-white · Oversized</span></figcaption></figure>
+      </div>
+    </div>
+
+    <div class="u9-outro">
+      <p>UPTOWN NINE<i></i></p>
+      <span>Only at</span>
+      <img src="assets/brand/belko-mark.png" alt="" width="44" height="52"><b class="wood-text">belko</b>
+    </div>
+  </div>
+</section>
+
+<!-- ================= STATUS ================= -->
+<section class="view" id="view-status" data-view="status" hidden>
+  <div class="page-head">
+    <div class="wrap">
+      <div class="kicker">Status</div>
+      <h1>System <span class="wood-text">status.</span></h1>
+      <p>Live overview of the game and all in-store systems. Staff can check here if a system is down before reporting it.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="status-game card" id="statusGame"></div>
+    <div class="section-head"><div><div class="kicker">In-store</div><h2>Store systems</h2></div><span class="updated" id="statusUpdated"></span></div>
+    <div class="sys-grid" id="sysGrid"></div>
+    <div class="legend" id="statusLegend"></div>
+  </div>
+</section>
+
+<!-- ================= SUPPORT ================= -->
+<section class="view" id="view-support" data-view="support" hidden>
+  <div class="page-head page-head--img" style="--img:url('../assets/img/support-slats.jpg')">
+    <div class="wrap">
+      <div class="kicker">Support</div>
+      <h1>We're here <span class="wood-text">to help.</span></h1>
+      <p>Questions, applications, reports or a problem in game – open a ticket in our Discord or send us an e-mail.</p>
+    </div>
+  </div>
+  <div class="wrap">
+    <div class="support">
+      <div class="card support-live" id="supportLive">
+        <div class="support-live__top">
+          <span class="big-dot"></span>
+          <div>
+            <div class="support-live__state" id="supState">Checking…</div>
+            <div class="support-live__next" id="supNext"></div>
+          </div>
+        </div>
+        <div class="support-live__clock"><svg class="ic"><use href="#i-clock"/></svg><span id="supClock">--:--</span><small>German time (CET/CEST)</small></div>
+        <table class="hours" id="hoursTable" aria-label="Support hours"></table>
+        <a class="btn btn--oak btn--block" href="https://discord.gg/E2aB6bTyca" target="_blank" rel="noopener"><svg class="ic"><use href="#i-discord"/></svg>Open a ticket on Discord</a>
+        <p class="fine">Tickets can be opened any time. Our team answers during support hours.</p>
+      </div>
+
+      <div class="support-side">
+        <div class="card contact">
+          <div class="contact__head"><span class="ic-box"><svg class="ic"><use href="#i-mail"/></svg></span><div><h3>Contact us by e-mail</h3><p>For tips, feedback and complaints.</p></div></div>
+          <button class="email" type="button" id="copyMail"><span id="mailAddr">belkostore.reachus@outlook.de</span><svg class="ic"><use href="#i-copy"/></svg></button>
+          <div class="topics" role="group" aria-label="Choose a topic">
+            <button class="topic is-on" type="button" data-topic="Tip"><svg class="ic"><use href="#i-bulb"/></svg>Tip</button>
+            <button class="topic" type="button" data-topic="Feedback"><svg class="ic"><use href="#i-chat"/></svg>Feedback</button>
+            <button class="topic" type="button" data-topic="Complaint"><svg class="ic"><use href="#i-alert"/></svg>Complaint</button>
+          </div>
+          <div class="contact__btns">
+            <a class="btn btn--oak" id="mailBtn" href="#"><svg class="ic"><use href="#i-mail"/></svg>Write an e-mail</a>
+            <a class="btn btn--ghost" id="gmailBtn" href="#" target="_blank" rel="noopener"><svg class="ic"><use href="#i-arrow"/></svg>Open in Gmail</a>
+          </div>
+        </div>
+
+        <div class="card faq">
+          <h3><svg class="ic"><use href="#i-help"/></svg>Quick answers</h3>
+          <details><summary>How do I apply for a job?</summary><p>Join our Discord and follow the application steps in the server. Applications are handled through tickets.</p></details>
+          <details><summary>Is Belko Store already playable?</summary><p>Not yet. Belko Store is in development. Follow the Status page and our Discord for updates and the release date.</p></details>
+          <details><summary>How do I report a player?</summary><p>Open a ticket on Discord with the username, what happened and – if possible – a screenshot or clip.</p></details>
+          <details><summary>Is this an official Roblox store?</summary><p>No. Belko Store is a fictional store inside a Roblox game made by our community. It is not affiliated with Roblox Corporation.</p></details>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+  <div class="footer__oak" aria-hidden="true"></div>
+  <div class="wrap footer__inner">
+    <div class="footer__brand">
+      <img src="assets/brand/belko-mark.png" alt="" width="40" height="46">
+      <div><span class="wood-text footer__word">belko</span><small>STORE</small><p>Everything under one roof.</p></div>
+    </div>
+    <div class="footer__cols">
+      <div><h4>Explore</h4><a href="#home" data-route="home">Home</a><a href="#stores" data-route="stores">Our Stores</a><a href="#uptown" data-route="uptown">Uptown Nine</a></div>
+      <div><h4>Help</h4><a href="#status" data-route="status">Status</a><a href="#support" data-route="support">Support</a><a href="https://discord.gg/E2aB6bTyca" target="_blank" rel="noopener">Discord</a></div>
+      <div><h4>Contact</h4><a href="mailto:belkostore.reachus@outlook.de">belkostore.reachus@outlook.de</a></div>
+    </div>
+  </div>
+  <div class="wrap footer__legal">
+    <span class="rbx"><svg class="ic"><use href="#i-roblox"/></svg>Belko Store is a roleplay experience on Roblox.</span>
+    <span>Belko Store and Uptown Nine are fictional brands. Not affiliated with, endorsed by or sponsored by Roblox Corporation.</span>
+    <span>&copy; <span id="year">2026</span> Belko Store</span>
+  </div>
+</footer>
+
+<!-- mobile tab bar -->
+<nav class="dock" aria-label="Main mobile">
+  <a href="#home" data-route="home"><svg class="ic"><use href="#i-home"/></svg><span>Home</span></a>
+  <a href="#stores" data-route="stores"><svg class="ic"><use href="#i-store"/></svg><span>Stores</span></a>
+  <a href="#uptown" data-route="uptown" class="dock--u9"><svg class="ic"><use href="#i-hanger"/></svg><span>U9</span></a>
+  <a href="#status" data-route="status"><svg class="ic"><use href="#i-pulse"/></svg><span>Status</span></a>
+  <a href="#support" data-route="support"><svg class="ic"><use href="#i-headset"/></svg><span>Support</span></a>
+</nav>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/config.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
