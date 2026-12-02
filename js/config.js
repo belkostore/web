@@ -34,7 +34,7 @@ window.BELKO = {
       { label: "Building, facade & roofs",       state: "done" },
       { label: "Exterior, parking & landscape",  state: "done" },
       { label: "Garden Centre glasshouse",       state: "done" },
-      { label: "Ceilings, lighting & plant room",state: "progress" },
+      { label: "Ceilings, lighting & plant room",state: "done" },
       { label: "Doors, lifts & escalators",      state: "progress" },
       { label: "User interface & team systems",  state: "progress" },
       { label: "Shelves, tills & self-checkouts",state: "planned" },
