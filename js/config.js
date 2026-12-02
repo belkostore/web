@@ -34,10 +34,10 @@ window.BELKO = {
       { label: "Building, facade & roofs",       state: "done" },
       { label: "Exterior, parking & landscape",  state: "done" },
       { label: "Garden Centre glasshouse",       state: "done" },
-      { label: "Ceilings, lighting & plant room",state: "done" },
-      { label: "Doors, lifts & escalators",      state: "progress" },
+      { label: "Doors, lifts & escalators",      state: "done" },
+      { label: "Shelves, tills & self-checkouts",state: "done" },
       { label: "User interface & team systems",  state: "progress" },
-      { label: "Shelves, tills & self-checkouts",state: "planned" },
+      { label: "Ceilings, lighting & plant room",state: "planned" },
       { label: "Products & release",             state: "planned" }
     ]
   },
@@ -50,7 +50,7 @@ window.BELKO = {
     { id: "cctv",     icon: "i-camera",   name: "CCTV",                  desc: "Cameras and the security monitor wall",               status: "maintenance" },
     { id: "fire",     icon: "i-fire",     name: "Fire Alarm System",     desc: "Fire alarm panel, detectors, call points, exit signs", status: "maintenance" },
     { id: "doors",    icon: "i-door",     name: "Doors & Access",        desc: "Automatic doors, lanyard scanners, gates",            status: "maintenance" },
-    { id: "lifts",    icon: "i-elevator", name: "Lifts & Escalators",    desc: "Glass lifts, escalators, emergency stops",            status: "maintenance" },
+    { id: "lifts",    icon: "i-elevator", name: "Lifts & Escalators",    desc: "Glass lifts, escalators, emergency stops",            status: "operational" },
     { id: "power",    icon: "i-cpu",      name: "Power & Plant Room",    desc: "Main switchboard, generator, lighting control",       status: "maintenance" }
   ],
 
