@@ -37,7 +37,7 @@ window.BELKO = {
       { label: "Doors, lifts & escalators",      state: "done" },
       { label: "Shelves, tills & self-checkouts",state: "done" },
       { label: "User interface & team systems",  state: "progress" },
-      { label: "Ceilings, lighting & plant room",state: "planned" },
+      { label: "Ceilings, lighting & plant room",state: "progress" },
       { label: "Products & release",             state: "planned" }
     ]
   },
